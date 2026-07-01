@@ -1,0 +1,235 @@
+{
+  "strategy": "template_rendered_from_project_profile",
+  "planning": {
+    "mode": "deterministic_profile_plus_llm",
+    "llmEnhanced": true,
+    "schemaVersion": "functional-test-plan.v1",
+    "message": "Generated from static project analysis and stable templates. LLM enhancement can add richer user-flow actions when enabled.",
+    "llmProvider": "groq",
+    "llmAddedTests": 7,
+    "llmMessage": "LLM supplied valid structured functional tests that were merged into stable templates."
+  },
+  "tests": [
+    {
+      "name": "UI route /admin/doctor loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/admin/doctor",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /admin/edit_doctor loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/admin/edit_doctor",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /admin/index loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/admin/index",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /admin/patient loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/admin/patient",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /admin/view_doctor loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/admin/view_doctor",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /admin_login loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/admin_login",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /change_password loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/change_password",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /doctor/comment loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/doctor/comment",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /doctor/edit_profile loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/doctor/edit_profile",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /doctor/index loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/doctor/index",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /doctor/patient loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/doctor/patient",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /doctor_login loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/doctor_login",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /index loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/index",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /signup loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/signup",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /user_appointment loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/user_appointment",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /user_login loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/user_login",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /view_appointment loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/view_appointment",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "Logout",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/logout",
+      "actions": [
+        {
+          "action": "click",
+          "locator": "logout"
+        },
+        {
+          "action": "assert_url",
+          "value": "/"
+        }
+      ],
+      "status": "passed"
+    }
+  ]
+}

@@ -1,0 +1,848 @@
+<testsuites id="" name="" tests="18" failures="17" skipped="0" errors="0" time="18.957738000000003">
+<testsuite name="functional.spec.ts" timestamp="2026-07-01T09:19:13.267Z" hostname="" tests="18" failures="17" skipped="0" time="6.306" errors="0">
+<testcase name="UI route /admin/doctor loads" classname="functional.spec.ts" time="1.149">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-admin-doctor-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-doctor-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-doctor-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-doctor-loads\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(received).toBeLessThan(expected)" type="expect.toBeLessThan">
+<![CDATA[  functional.spec.ts:5:5 › UI route /admin/doctor loads ────────────────────────────────────────────
+
+    Error: expect(received).toBeLessThan(expected)
+
+    Expected: < 400
+    Received:   503
+
+       5 | test('UI route /admin/doctor loads', async ({ page }) => {
+       6 |   const response = await page.goto(`${baseUrl}/admin/doctor`);
+    >  7 |   expect(response.status()).toBeLessThan(400);
+         |                             ^
+       8 |   const content = await page.content();
+       9 |   expect(content).not.toContain('Service Unavailable');
+      10 |   expect(content).not.toContain('Error 503');
+        at C:\migrations\workspace_restores\60b2fadb-22be-4717-aa43-54c8b26f3aa8\tests-20260701-091717-1a3e1c80\.functional_tests\playwright\functional.spec.ts:7:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-doctor-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-doctor-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-admin-doctor-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-doctor-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-admin-doctor-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="UI route /admin/edit_doctor loads" classname="functional.spec.ts" time="0.254">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-admin-edit-doctor-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-edit-doctor-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-edit-doctor-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-edit-doctor-loads\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(received).toBeLessThan(expected)" type="expect.toBeLessThan">
+<![CDATA[  functional.spec.ts:13:5 › UI route /admin/edit_doctor loads ──────────────────────────────────────
+
+    Error: expect(received).toBeLessThan(expected)
+
+    Expected: < 400
+    Received:   503
+
+      13 | test('UI route /admin/edit_doctor loads', async ({ page }) => {
+      14 |   const response = await page.goto(`${baseUrl}/admin/edit_doctor`);
+    > 15 |   expect(response.status()).toBeLessThan(400);
+         |                             ^
+      16 |   const content = await page.content();
+      17 |   expect(content).not.toContain('Service Unavailable');
+      18 |   expect(content).not.toContain('Error 503');
+        at C:\migrations\workspace_restores\60b2fadb-22be-4717-aa43-54c8b26f3aa8\tests-20260701-091717-1a3e1c80\.functional_tests\playwright\functional.spec.ts:15:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-edit-doctor-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-edit-doctor-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-admin-edit-doctor-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-edit-doctor-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-admin-edit-doctor-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="UI route /admin/index loads" classname="functional.spec.ts" time="0.241">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-admin-index-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-index-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-index-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-index-loads\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(received).toBeLessThan(expected)" type="expect.toBeLessThan">
+<![CDATA[  functional.spec.ts:21:5 › UI route /admin/index loads ────────────────────────────────────────────
+
+    Error: expect(received).toBeLessThan(expected)
+
+    Expected: < 400
+    Received:   503
+
+      21 | test('UI route /admin/index loads', async ({ page }) => {
+      22 |   const response = await page.goto(`${baseUrl}/admin/index`);
+    > 23 |   expect(response.status()).toBeLessThan(400);
+         |                             ^
+      24 |   const content = await page.content();
+      25 |   expect(content).not.toContain('Service Unavailable');
+      26 |   expect(content).not.toContain('Error 503');
+        at C:\migrations\workspace_restores\60b2fadb-22be-4717-aa43-54c8b26f3aa8\tests-20260701-091717-1a3e1c80\.functional_tests\playwright\functional.spec.ts:23:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-index-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-index-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-admin-index-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-index-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-admin-index-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="UI route /admin/patient loads" classname="functional.spec.ts" time="0.292">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-admin-patient-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-patient-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-patient-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-patient-loads\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(received).toBeLessThan(expected)" type="expect.toBeLessThan">
+<![CDATA[  functional.spec.ts:29:5 › UI route /admin/patient loads ──────────────────────────────────────────
+
+    Error: expect(received).toBeLessThan(expected)
+
+    Expected: < 400
+    Received:   503
+
+      29 | test('UI route /admin/patient loads', async ({ page }) => {
+      30 |   const response = await page.goto(`${baseUrl}/admin/patient`);
+    > 31 |   expect(response.status()).toBeLessThan(400);
+         |                             ^
+      32 |   const content = await page.content();
+      33 |   expect(content).not.toContain('Service Unavailable');
+      34 |   expect(content).not.toContain('Error 503');
+        at C:\migrations\workspace_restores\60b2fadb-22be-4717-aa43-54c8b26f3aa8\tests-20260701-091717-1a3e1c80\.functional_tests\playwright\functional.spec.ts:31:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-patient-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-patient-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-admin-patient-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-patient-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-admin-patient-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="UI route /admin/view_doctor loads" classname="functional.spec.ts" time="0.257">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-admin-view-doctor-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-view-doctor-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-view-doctor-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-view-doctor-loads\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(received).toBeLessThan(expected)" type="expect.toBeLessThan">
+<![CDATA[  functional.spec.ts:37:5 › UI route /admin/view_doctor loads ──────────────────────────────────────
+
+    Error: expect(received).toBeLessThan(expected)
+
+    Expected: < 400
+    Received:   503
+
+      37 | test('UI route /admin/view_doctor loads', async ({ page }) => {
+      38 |   const response = await page.goto(`${baseUrl}/admin/view_doctor`);
+    > 39 |   expect(response.status()).toBeLessThan(400);
+         |                             ^
+      40 |   const content = await page.content();
+      41 |   expect(content).not.toContain('Service Unavailable');
+      42 |   expect(content).not.toContain('Error 503');
+        at C:\migrations\workspace_restores\60b2fadb-22be-4717-aa43-54c8b26f3aa8\tests-20260701-091717-1a3e1c80\.functional_tests\playwright\functional.spec.ts:39:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-view-doctor-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-view-doctor-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-admin-view-doctor-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-view-doctor-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-admin-view-doctor-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="UI route /admin_login loads" classname="functional.spec.ts" time="0.279">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-admin-login-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-login-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-login-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-login-loads\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(received).toBeLessThan(expected)" type="expect.toBeLessThan">
+<![CDATA[  functional.spec.ts:45:5 › UI route /admin_login loads ────────────────────────────────────────────
+
+    Error: expect(received).toBeLessThan(expected)
+
+    Expected: < 400
+    Received:   503
+
+      45 | test('UI route /admin_login loads', async ({ page }) => {
+      46 |   const response = await page.goto(`${baseUrl}/admin_login`);
+    > 47 |   expect(response.status()).toBeLessThan(400);
+         |                             ^
+      48 |   const content = await page.content();
+      49 |   expect(content).not.toContain('Service Unavailable');
+      50 |   expect(content).not.toContain('Error 503');
+        at C:\migrations\workspace_restores\60b2fadb-22be-4717-aa43-54c8b26f3aa8\tests-20260701-091717-1a3e1c80\.functional_tests\playwright\functional.spec.ts:47:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-login-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-login-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-admin-login-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-login-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-admin-login-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="UI route /change_password loads" classname="functional.spec.ts" time="0.264">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-change-password-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-change-password-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-change-password-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-change-password-loads\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(received).toBeLessThan(expected)" type="expect.toBeLessThan">
+<![CDATA[  functional.spec.ts:53:5 › UI route /change_password loads ────────────────────────────────────────
+
+    Error: expect(received).toBeLessThan(expected)
+
+    Expected: < 400
+    Received:   503
+
+      53 | test('UI route /change_password loads', async ({ page }) => {
+      54 |   const response = await page.goto(`${baseUrl}/change_password`);
+    > 55 |   expect(response.status()).toBeLessThan(400);
+         |                             ^
+      56 |   const content = await page.content();
+      57 |   expect(content).not.toContain('Service Unavailable');
+      58 |   expect(content).not.toContain('Error 503');
+        at C:\migrations\workspace_restores\60b2fadb-22be-4717-aa43-54c8b26f3aa8\tests-20260701-091717-1a3e1c80\.functional_tests\playwright\functional.spec.ts:55:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-change-password-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-change-password-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-change-password-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-change-password-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-change-password-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="UI route /doctor/comment loads" classname="functional.spec.ts" time="0.282">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-doctor-comment-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-doctor-comment-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-doctor-comment-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-doctor-comment-loads\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(received).toBeLessThan(expected)" type="expect.toBeLessThan">
+<![CDATA[  functional.spec.ts:61:5 › UI route /doctor/comment loads ─────────────────────────────────────────
+
+    Error: expect(received).toBeLessThan(expected)
+
+    Expected: < 400
+    Received:   503
+
+      61 | test('UI route /doctor/comment loads', async ({ page }) => {
+      62 |   const response = await page.goto(`${baseUrl}/doctor/comment`);
+    > 63 |   expect(response.status()).toBeLessThan(400);
+         |                             ^
+      64 |   const content = await page.content();
+      65 |   expect(content).not.toContain('Service Unavailable');
+      66 |   expect(content).not.toContain('Error 503');
+        at C:\migrations\workspace_restores\60b2fadb-22be-4717-aa43-54c8b26f3aa8\tests-20260701-091717-1a3e1c80\.functional_tests\playwright\functional.spec.ts:63:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-doctor-comment-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-doctor-comment-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-doctor-comment-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-doctor-comment-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-doctor-comment-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="UI route /doctor/edit_profile loads" classname="functional.spec.ts" time="0.26">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-doctor-edit-profile-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-doctor-edit-profile-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-doctor-edit-profile-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-doctor-edit-profile-loads\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(received).toBeLessThan(expected)" type="expect.toBeLessThan">
+<![CDATA[  functional.spec.ts:69:5 › UI route /doctor/edit_profile loads ────────────────────────────────────
+
+    Error: expect(received).toBeLessThan(expected)
+
+    Expected: < 400
+    Received:   503
+
+      69 | test('UI route /doctor/edit_profile loads', async ({ page }) => {
+      70 |   const response = await page.goto(`${baseUrl}/doctor/edit_profile`);
+    > 71 |   expect(response.status()).toBeLessThan(400);
+         |                             ^
+      72 |   const content = await page.content();
+      73 |   expect(content).not.toContain('Service Unavailable');
+      74 |   expect(content).not.toContain('Error 503');
+        at C:\migrations\workspace_restores\60b2fadb-22be-4717-aa43-54c8b26f3aa8\tests-20260701-091717-1a3e1c80\.functional_tests\playwright\functional.spec.ts:71:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-doctor-edit-profile-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-doctor-edit-profile-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-doctor-edit-profile-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-doctor-edit-profile-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-doctor-edit-profile-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="UI route /doctor/index loads" classname="functional.spec.ts" time="0.273">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-doctor-index-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-doctor-index-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-doctor-index-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-doctor-index-loads\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(received).toBeLessThan(expected)" type="expect.toBeLessThan">
+<![CDATA[  functional.spec.ts:77:5 › UI route /doctor/index loads ───────────────────────────────────────────
+
+    Error: expect(received).toBeLessThan(expected)
+
+    Expected: < 400
+    Received:   503
+
+      77 | test('UI route /doctor/index loads', async ({ page }) => {
+      78 |   const response = await page.goto(`${baseUrl}/doctor/index`);
+    > 79 |   expect(response.status()).toBeLessThan(400);
+         |                             ^
+      80 |   const content = await page.content();
+      81 |   expect(content).not.toContain('Service Unavailable');
+      82 |   expect(content).not.toContain('Error 503');
+        at C:\migrations\workspace_restores\60b2fadb-22be-4717-aa43-54c8b26f3aa8\tests-20260701-091717-1a3e1c80\.functional_tests\playwright\functional.spec.ts:79:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-doctor-index-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-doctor-index-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-doctor-index-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-doctor-index-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-doctor-index-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="UI route /doctor/patient loads" classname="functional.spec.ts" time="0.238">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-doctor-patient-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-doctor-patient-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-doctor-patient-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-doctor-patient-loads\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(received).toBeLessThan(expected)" type="expect.toBeLessThan">
+<![CDATA[  functional.spec.ts:85:5 › UI route /doctor/patient loads ─────────────────────────────────────────
+
+    Error: expect(received).toBeLessThan(expected)
+
+    Expected: < 400
+    Received:   503
+
+      85 | test('UI route /doctor/patient loads', async ({ page }) => {
+      86 |   const response = await page.goto(`${baseUrl}/doctor/patient`);
+    > 87 |   expect(response.status()).toBeLessThan(400);
+         |                             ^
+      88 |   const content = await page.content();
+      89 |   expect(content).not.toContain('Service Unavailable');
+      90 |   expect(content).not.toContain('Error 503');
+        at C:\migrations\workspace_restores\60b2fadb-22be-4717-aa43-54c8b26f3aa8\tests-20260701-091717-1a3e1c80\.functional_tests\playwright\functional.spec.ts:87:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-doctor-patient-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-doctor-patient-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-doctor-patient-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-doctor-patient-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-doctor-patient-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="UI route /doctor_login loads" classname="functional.spec.ts" time="0.832">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-doctor-login-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-doctor-login-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-doctor-login-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-doctor-login-loads\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(received).toBeLessThan(expected)" type="expect.toBeLessThan">
+<![CDATA[  functional.spec.ts:93:5 › UI route /doctor_login loads ───────────────────────────────────────────
+
+    Error: expect(received).toBeLessThan(expected)
+
+    Expected: < 400
+    Received:   503
+
+      93 | test('UI route /doctor_login loads', async ({ page }) => {
+      94 |   const response = await page.goto(`${baseUrl}/doctor_login`);
+    > 95 |   expect(response.status()).toBeLessThan(400);
+         |                             ^
+      96 |   const content = await page.content();
+      97 |   expect(content).not.toContain('Service Unavailable');
+      98 |   expect(content).not.toContain('Error 503');
+        at C:\migrations\workspace_restores\60b2fadb-22be-4717-aa43-54c8b26f3aa8\tests-20260701-091717-1a3e1c80\.functional_tests\playwright\functional.spec.ts:95:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-doctor-login-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-doctor-login-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-doctor-login-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-doctor-login-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-doctor-login-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="UI route /index loads" classname="functional.spec.ts" time="0.252">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-index-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-index-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-index-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-index-loads\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(received).toBeLessThan(expected)" type="expect.toBeLessThan">
+<![CDATA[  functional.spec.ts:101:5 › UI route /index loads ─────────────────────────────────────────────────
+
+    Error: expect(received).toBeLessThan(expected)
+
+    Expected: < 400
+    Received:   503
+
+      101 | test('UI route /index loads', async ({ page }) => {
+      102 |   const response = await page.goto(`${baseUrl}/index`);
+    > 103 |   expect(response.status()).toBeLessThan(400);
+          |                             ^
+      104 |   const content = await page.content();
+      105 |   expect(content).not.toContain('Service Unavailable');
+      106 |   expect(content).not.toContain('Error 503');
+        at C:\migrations\workspace_restores\60b2fadb-22be-4717-aa43-54c8b26f3aa8\tests-20260701-091717-1a3e1c80\.functional_tests\playwright\functional.spec.ts:103:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-index-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-index-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-index-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-index-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-index-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="UI route /signup loads" classname="functional.spec.ts" time="0.31">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-signup-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-signup-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-signup-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-signup-loads\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(received).toBeLessThan(expected)" type="expect.toBeLessThan">
+<![CDATA[  functional.spec.ts:109:5 › UI route /signup loads ────────────────────────────────────────────────
+
+    Error: expect(received).toBeLessThan(expected)
+
+    Expected: < 400
+    Received:   503
+
+      109 | test('UI route /signup loads', async ({ page }) => {
+      110 |   const response = await page.goto(`${baseUrl}/signup`);
+    > 111 |   expect(response.status()).toBeLessThan(400);
+          |                             ^
+      112 |   const content = await page.content();
+      113 |   expect(content).not.toContain('Service Unavailable');
+      114 |   expect(content).not.toContain('Error 503');
+        at C:\migrations\workspace_restores\60b2fadb-22be-4717-aa43-54c8b26f3aa8\tests-20260701-091717-1a3e1c80\.functional_tests\playwright\functional.spec.ts:111:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-signup-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-signup-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-signup-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-signup-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-signup-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="UI route /user_appointment loads" classname="functional.spec.ts" time="0.277">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-user-appointment-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-user-appointment-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-user-appointment-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-user-appointment-loads\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(received).toBeLessThan(expected)" type="expect.toBeLessThan">
+<![CDATA[  functional.spec.ts:117:5 › UI route /user_appointment loads ──────────────────────────────────────
+
+    Error: expect(received).toBeLessThan(expected)
+
+    Expected: < 400
+    Received:   503
+
+      117 | test('UI route /user_appointment loads', async ({ page }) => {
+      118 |   const response = await page.goto(`${baseUrl}/user_appointment`);
+    > 119 |   expect(response.status()).toBeLessThan(400);
+          |                             ^
+      120 |   const content = await page.content();
+      121 |   expect(content).not.toContain('Service Unavailable');
+      122 |   expect(content).not.toContain('Error 503');
+        at C:\migrations\workspace_restores\60b2fadb-22be-4717-aa43-54c8b26f3aa8\tests-20260701-091717-1a3e1c80\.functional_tests\playwright\functional.spec.ts:119:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-user-appointment-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-user-appointment-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-user-appointment-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-user-appointment-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-user-appointment-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="UI route /user_login loads" classname="functional.spec.ts" time="0.245">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-user-login-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-user-login-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-user-login-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-user-login-loads\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(received).toBeLessThan(expected)" type="expect.toBeLessThan">
+<![CDATA[  functional.spec.ts:125:5 › UI route /user_login loads ────────────────────────────────────────────
+
+    Error: expect(received).toBeLessThan(expected)
+
+    Expected: < 400
+    Received:   503
+
+      125 | test('UI route /user_login loads', async ({ page }) => {
+      126 |   const response = await page.goto(`${baseUrl}/user_login`);
+    > 127 |   expect(response.status()).toBeLessThan(400);
+          |                             ^
+      128 |   const content = await page.content();
+      129 |   expect(content).not.toContain('Service Unavailable');
+      130 |   expect(content).not.toContain('Error 503');
+        at C:\migrations\workspace_restores\60b2fadb-22be-4717-aa43-54c8b26f3aa8\tests-20260701-091717-1a3e1c80\.functional_tests\playwright\functional.spec.ts:127:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-user-login-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-user-login-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-user-login-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-user-login-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-user-login-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="UI route /view_appointment loads" classname="functional.spec.ts" time="0.315">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-view-appointment-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-view-appointment-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-view-appointment-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-view-appointment-loads\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(received).toBeLessThan(expected)" type="expect.toBeLessThan">
+<![CDATA[  functional.spec.ts:133:5 › UI route /view_appointment loads ──────────────────────────────────────
+
+    Error: expect(received).toBeLessThan(expected)
+
+    Expected: < 400
+    Received:   503
+
+      133 | test('UI route /view_appointment loads', async ({ page }) => {
+      134 |   const response = await page.goto(`${baseUrl}/view_appointment`);
+    > 135 |   expect(response.status()).toBeLessThan(400);
+          |                             ^
+      136 |   const content = await page.content();
+      137 |   expect(content).not.toContain('Service Unavailable');
+      138 |   expect(content).not.toContain('Error 503');
+        at C:\migrations\workspace_restores\60b2fadb-22be-4717-aa43-54c8b26f3aa8\tests-20260701-091717-1a3e1c80\.functional_tests\playwright\functional.spec.ts:135:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-view-appointment-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-view-appointment-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-view-appointment-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-view-appointment-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-view-appointment-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Logout" classname="functional.spec.ts" time="0.286">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-Logout\test-finished-1.png]]
+
+[[ATTACHMENT|test-results\functional-Logout\video.webm]]
+
+[[ATTACHMENT|test-results\functional-Logout\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>
